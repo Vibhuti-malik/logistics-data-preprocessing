@@ -1,1 +1,61 @@
-
+order_id,distance_km,delivery_time_hours,package_weight_kg,traffic_level,weather,vehicle_type,delivery_status
+ORD1001,13.73,3.54,14.17,Medium,Clear,Truck,On Time
+ORD1002,33.32,5.06,5.19,Medium,Cloudy,Van,On Time
+ORD1003,25.89,5.58,8.02,Medium,Rainy,Van,Delayed
+ORD1004,21.35,8.61,10.69,High,Cloudy,Bike,On Time
+ORD1005,,7.19,5.77,High,Cloudy,Bike,Delayed
+ORD1006,6.3,2.97,14.59,High,Clear,Bike,On Time
+ORD1007,2.97,7.15,14.46,Medium,Cloudy,Van,On Time
+ORD1008,120.0,5.73,4.15,Low,Rainy,Van,On Time
+ORD1009,21.44,5.15,7.71,Low,Clear,Van,On Time
+ORD1010,25.07,7.72,4.86,High,Clear,Bike,Delayed
+ORD1011,1.7,8.56,4.63,Medium,Rainy,Truck,Delayed
+ORD1012,33.98,8.36,,Low,Cloudy,Van,Delayed
+ORD1013,29.3,4.82,9.34,Low,Cloudy,Van,On Time
+ORD1014,8.22,5.88,7.79,Medium,Cloudy,Van,On Time
+ORD1015,7.18,7.16,1.25,Low,Clear,Van,Delayed
+ORD1016,7.24,8.45,4.54,Low,Clear,Bike,Delayed
+ORD1017,11.34,5.54,13.67,Medium,Rainy,Van,Delayed
+ORD1018,18.84,6.13,3.97,Medium,Rainy,Van,On Time
+ORD1019,15.69,4.29,2.6,,Rainy,Bike,On Time
+ORD1020,10.9,4.11,7.6,Low,Rainy,Bike,Delayed
+ORD1021,21.8,8.13,14.79,Medium,Clear,Bike,On Time
+ORD1022,5.74,9.21,4.01,Low,Clear,Bike,Delayed
+ORD1023,10.93,6.36,10.25,Medium,Cloudy,Truck,Delayed
+ORD1024,13.46,8.51,11.54,Medium,Cloudy,Van,On Time
+ORD1025,16.51,7.22,3.95,Medium,Cloudy,Van,Delayed
+ORD1026,27.7,5.21,11.06,High,Cloudy,Bike,Delayed
+ORD1027,7.79,7.22,5.83,Medium,Rainy,Van,On Time
+ORD1028,,9.58,9.67,Medium,Clear,Van,Delayed
+ORD1029,21.14,6.43,9.69,Low,Clear,Bike,On Time
+ORD1030,2.58,9.63,8.27,Medium,Clear,Van,Delayed
+ORD1031,21.66,1.26,1.81,Low,Cloudy,Van,On Time
+ORD1032,6.8,30.0,12.61,Low,Clear,Van,Delayed
+ORD1033,3.21,6.67,5.15,High,Clear,Van,On Time
+ORD1034,33.26,5.9,3.2,Medium,Clear,Bike,On Time
+ORD1035,33.83,6.68,1.09,High,Clear,Van,Delayed
+ORD1036,28.49,2.52,9.07,Medium,,Van,On Time
+ORD1037,11.36,6.06,10.32,High,Clear,Van,On Time
+ORD1038,4.32,7.21,0.74,Medium,Clear,Truck,Delayed
+ORD1039,24.26,9.46,7.93,Medium,Rainy,Van,Delayed
+ORD1040,15.97,5.46,3.78,Medium,Clear,Bike,On Time
+ORD1041,5.15,4.88,9.86,Low,Clear,Bike,On Time
+ORD1042,17.84,5.5,3.03,Medium,Clear,Van,On Time
+ORD1043,2.17,8.33,10.52,Low,Cloudy,Bike,On Time
+ORD1044,31.92,7.16,6.11,Low,Clear,Van,On Time
+ORD1045,9.8,5.44,,Medium,Cloudy,Truck,On Time
+ORD1046,23.53,7.53,2.49,Low,Clear,Van,Delayed
+ORD1047,11.6,6.69,5.45,High,Clear,Van,Delayed
+ORD1048,18.68,8.44,2.15,High,Clear,Van,Delayed
+ORD1049,19.59,5.1,13.91,High,Clear,Van,On Time
+ORD1050,7.29,5.84,13.22,Medium,Cloudy,Van,On Time
+ORD1051,33.97,5.72,4.24,Low,Cloudy,Truck,On Time
+ORD1052,27.35,3.57,10.07,High,Rainy,Van,On Time
+ORD1053,32.94,7.09,60.0,Medium,Clear,Truck,On Time
+ORD1054,31.42,7.02,8.55,High,Clear,Truck,Delayed
+ORD1055,21.33,6.51,8.18,High,Cloudy,Bike,On Time
+ORD1056,32.34,6.03,4.01,High,Clear,Bike,On Time
+ORD1057,4.01,3.67,1.85,Low,Clear,Bike,On Time
+ORD1058,7.66,5.66,13.51,Medium,Clear,Bike,Delayed
+ORD1059,2.54,5.81,13.56,High,Clear,Bike,On Time
+ORD1060,12.06,4.9,9.68,Medium,Rainy,Van,On Time
